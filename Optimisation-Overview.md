@@ -1,3 +1,4 @@
 The optimisation section of SEM involves achieving gradual improvements within an account. The majority of activity is made up of [[A/B Testing|A/B Testing]] and [[Keyword Improvements|Keyword Improvements]], and is constantly adding to the accounts and creating small improvements.
 
 
+The optimisation process is essentially the ongoing maintenance of an account which leads to small but constant improvement. These improvements will generally relate to [[improvements in ad copy|A/B Testing]], better targeting, more relevant keywords and the removal of irrelevant keywords, whilst at the same time overseeing the account settings to ensure correct settings and minimal waste in spend.
