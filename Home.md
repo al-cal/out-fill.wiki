@@ -1,7 +1,7 @@
 Introduction to optimisation 
 
 
-[Link to home|Home]
+[[Link to home|Home]]
 
 
 Overview
